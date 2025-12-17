@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+File: index.html
+GUI Assignment: Scrabble
+Antonio Hbaiter, University of Massachusetts Lowell Computer Science, antonio_hbaiter@student.uml.edu
+Copyright (c) 2025 by Antonio. All rights reserved. May be freely copied or excerpted for educational purposes with credit to the author.
+created by AH on 12/17/2025
+-->
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Scrabble</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+    <script src="graphics_data/Scrabble_Pieces_AssociativeArray_Jesse.js"></script>
+    <script src="javascript/scrabble.js"></script>
+  </head>
+  <body>
+		<h1>Scrabble!</h1>
+		
+    <h2>Score: <span id="scoreval"></span></h2>
+
+        <div id="board">
+            <div class="board_slots">
+              <div class="board_slot"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot" data-type="double_word"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot" data-type="double_letter"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot" data-type="double_letter"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot" data-type="double_word"></div>
+              <div class="board_slot"></div>
+              <div class="board_slot"></div>
+          </div>
+        </div>
+
+        <div class="button-container">
+          <button id="submit_button">Submit</button>
+          <button id="refresh_button">Refresh</button>
+          <button id="restart_button">Restart</button>
+        </div>
+
+        <div id="rack">
+            <div class="hand">
+                <div class="hand_slot"></div>
+                <div class="hand_slot"></div>
+                <div class="hand_slot"></div>
+                <div class="hand_slot"></div>
+                <div class="hand_slot"></div>
+                <div class="hand_slot"></div>
+                <div class="hand_slot"></div>
+            </div>
+        </div>
+  </body>

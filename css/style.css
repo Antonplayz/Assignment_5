@@ -1,0 +1,117 @@
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+.button-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#board {
+    width: 1129px;
+    height:80px;
+    background-image: url('../graphics_data/Scrabble_Board_OneLine.png');
+    background-size: cover;
+    position: relative;
+    margin: 0 auto;
+}
+
+#rack {
+    width: 640px;
+    height: 182px;
+    background-image: url('../graphics_data/scrabble-tile-holder-406774_640.png');
+    background-size: cover;
+    position: relative;
+    margin: 0 auto;
+    z-index:0;
+}
+
+.hand {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-left:10px;
+    z-index:1;
+}
+
+.tile {
+    z-index: 10;
+}
+
+.hand_slot {
+    width: 70px;
+    height: 70px;
+    
+}
+
+.hand_slot img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.board_slots {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.board_slot {
+    height: 67px;
+}
+
+.board_slot:nth-child(1), 
+.board_slot:nth-child(7) {
+    width: 66px;
+}
+
+.board_slot:nth-child(2),
+.board_slot:nth-child(12) {
+    width: 71px;
+}
+
+.board_slot:nth-child(3),
+.board_slot:nth-child(4),
+.board_slot:nth-child(10),
+.board_slot:nth-child(11),
+.board_slot:nth-child(13) {
+    width: 69px;
+}
+
+.board_slot:nth-child(5) {
+    width: 67px;
+}
+
+.board_slot:nth-child(6),
+.board_slot:nth-child(8) {
+    width: 70px;
+}
+
+.board_slot:nth-child(9),
+.board_slot:nth-child(15) {
+    width: 68px;
+}
+
+.board_slot:nth-child(14) {
+    width: 72px;
+}
+
+.board_slot img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
